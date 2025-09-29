@@ -1,0 +1,7 @@
+{
+  "broker": "zerodha",
+  "clientID": "QS1888",
+  "appKey": "w4nc0truckwjppkd",
+  "appSecret": "kuu3q2v5liav9e2f1gashk8jqpfoxxts",
+  "redirectUrl": "http://localhost:8080/apis/broker/login/zerodha"
+}

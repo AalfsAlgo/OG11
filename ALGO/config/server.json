@@ -1,0 +1,7 @@
+{
+  "port": 8080,
+  "enableSSL": false,
+  "sslPort": 8443,
+  "deployDir": "C:/Users/User/Desktop/OG/temp",
+  "logFileDir": "C:/Users/User/Desktop/OG/temp/logs"
+}
